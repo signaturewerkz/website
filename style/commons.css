@@ -1,0 +1,47 @@
+.title {
+    text-shadow: 2px 2px gray;
+}
+
+.content {
+    line-height: 5px;
+}
+
+.container {
+    width: 1000px;
+    height: 670px;
+
+    outline: 3px gray;
+    outline-style: solid;
+
+    background-color: rgb(46, 39, 39);
+
+	margin: 0 auto;
+    margin-top: 150px; /* im lazy */
+}
+
+#space {
+    line-height: 150px;
+}
+
+#links {
+    text-shadow: none;
+    word-spacing: 15px;
+}
+
+.carousel-container {
+    margin: 0 auto;
+    width: 500px;
+    height: 350px;
+    outline: 3px black;
+    outline-style: solid;
+}
+
+.caption {
+    color: rgb(77, 73, 73);
+    font-size: smaller;
+    font-family: Arial;
+}
+
+#space { 
+    line-height: 15px
+}
